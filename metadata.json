@@ -1,0 +1,8 @@
+
+{
+  "name": "Lumina Art & Editing Studio",
+  "description": "A high-end, minimalist portfolio for creative art and professional video editing services, featuring dark mode aesthetic and interactive displays.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
